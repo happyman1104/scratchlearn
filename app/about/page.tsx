@@ -6,7 +6,7 @@ export const metadata = {
 };
 
 export default function About() {
-  // Data tim PKM dengan tambahan properti isDeveloper khusus untukmu
+  // Data tim PKM lengkap beserta Rangga dan Ubai
   const timPKM = [
     {
       nama: "Muhammad Rafliansyah",
@@ -52,6 +52,18 @@ export default function About() {
     },
     {
       nama: "Muhammad Ihsanul Hadi",
+      peran: "Anggota",
+      isKetua: false,
+      isDeveloper: false,
+    },
+    {
+      nama: "Rangga Rasendriya",
+      peran: "Anggota",
+      isKetua: false,
+      isDeveloper: false,
+    },
+    {
+      nama: "Ubaidillah",
       peran: "Anggota",
       isKetua: false,
       isDeveloper: false,
