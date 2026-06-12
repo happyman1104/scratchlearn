@@ -45,12 +45,6 @@ export default function About() {
       isDeveloper: false,
     },
     {
-      nama: "Muhammad Harsyah",
-      peran: "Anggota",
-      isKetua: false,
-      isDeveloper: false,
-    },
-    {
       nama: "Muhammad Ihsanul Hadi",
       peran: "Anggota",
       isKetua: false,
